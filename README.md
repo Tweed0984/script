@@ -9,5 +9,5 @@ irm https://raw.githubusercontent.com/Tweed0984/script/main/Windows-Network-Mode
 ## 国内加速
 
 ```powershell
-irm "https://cdn.jsdelivr.net/gh/Tweed0984/script@main/NetworkModeSwitch.ps1" | iex
+irm "https://cdn.jsdelivr.net/gh/Tweed0984/script@main/Windows-Network-Mode-Switcher.ps1" | iex
 ```
