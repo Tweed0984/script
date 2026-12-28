@@ -5,6 +5,14 @@
 # 旁路由：重新获取 DHCP 地址 -> 固定 IP -> 指定网关和 DNS
 # ============================================================
 
+# Windows PowerShell 5.1 中文编码兼容
+chcp.com 65001 > $null
+
+[Console]::InputEncoding = New-Object System.Text.UTF8Encoding($false)
+[Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false)
+
+$OutputEncoding = New-Object System.Text.UTF8Encoding($false)
+
 $InterfaceAlias = "以太网"
 $BypassGateway  = "10.50.0.141"
 $BypassDNS      = "10.50.0.141"
