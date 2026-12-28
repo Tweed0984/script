@@ -5,6 +5,13 @@
 # 旁路由：重新获取 DHCP 地址 -> 固定 IP -> 指定网关和 DNS
 # ============================================================
 
+# 设置控制台 UTF-8 编码
+try {
+    [Console]::InputEncoding = [System.Text.UTF8Encoding]::new()
+    [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new()
+}
+catch {}
+
 $InterfaceAlias = "以太网"
 $BypassGateway  = "10.50.0.141"
 $BypassDNS      = "10.50.0.141"
